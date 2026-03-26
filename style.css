@@ -1,0 +1,10 @@
+/* Oculta a div externa que contém o span e o botão do Meta AI */
+div:has(> span > button[aria-label="Meta AI"]) {
+    display: none !important;
+}
+
+/* Mantém as regras anteriores como garantia de segurança */
+span:has(button[aria-label="Meta AI"]),
+button[aria-label="Meta AI"] {
+    display: none !important;
+}

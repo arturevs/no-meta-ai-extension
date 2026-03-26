@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Remover Meta AI do WhatsApp",
+  "version": "1.0",
+  "description": "Oculta o botão do Meta AI na interface do WhatsApp Web.",
+  "content_scripts": [
+    {
+      "matches": ["*://web.whatsapp.com/*"],
+      "css": ["style.css"]
+    }
+  ]
+}
